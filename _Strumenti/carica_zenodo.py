@@ -185,7 +185,7 @@ def main():
             if r.status_code not in (200, 201):
                 sys.exit(f"✗ nuova versione non creata ({r.status_code}): {r.text[:200]}")
             nuovo = int(r.json()["links"]["latest_draft"].rstrip("/").split("/")[-1])
-            bozza = {"deposit_id": nuovo, "url": f"https://zenodo.org/deposit/{nuovo}"}
+            bozza = {"deposit_id": nuovo, "url": f"https://zenodo.org/uploads/{nuovo}"}
             fatto["bozza"] = bozza
             v["zenodo"] = fatto
             salva(cartella, v)
@@ -227,7 +227,7 @@ def main():
     if r.status_code not in (200, 201):
         sys.exit(f"✗ creazione fallita ({r.status_code}): {r.text[:400]}")
     dep = r.json()
-    dati = {"deposit_id": dep["id"], "url": dep["links"]["html"], "pubblicato": False}
+    dati = {"deposit_id": dep["id"], "url": f"https://zenodo.org/uploads/{dep['id']}", "pubblicato": False}
     riservato = dep.get("metadata", {}).get("prereserve_doi", {})
     if riservato.get("doi"):
         dati["doi_riservato"] = riservato["doi"]

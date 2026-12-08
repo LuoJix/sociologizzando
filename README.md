@@ -39,7 +39,7 @@ Giovanni Martini, sociologo. Dopo aver fatto l'insegnante, ha lavorato per più 
 ## I volumi
 
 - **1. Lo sappiamo già — Misurare le disuguaglianze di salute con dati pubblici e strumenti gratuiti** — [ebook](https://doi.org/10.5281/zenodo.24371970) · [materiali](https://doi.org/10.5281/zenodo.24371812)
-- **2. A parole — Contare e leggere le parole dei documenti pubblici con strumenti gratuiti** — [materiali](https://doi.org/10.5281/zenodo.24371812)
+- **2. A parole — Contare e leggere le parole dei documenti pubblici con strumenti gratuiti** — [ebook](https://doi.org/10.5281/zenodo.24971647) · [materiali](https://doi.org/10.5281/zenodo.24371812)
 
 I libri sono gratuiti in digitale; il cartaceo, per chi lo preferisce, sta su Amazon. In questo repository ci sono, per ogni volume, il testo in `.md` e la cartella `Materiali/`; ogni versione dei materiali è archiviata anche su Zenodo, con un indirizzo stabile da citare.
 
