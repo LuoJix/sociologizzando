@@ -31,9 +31,11 @@ si trova all'indirizzo:
 
   https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.it
 
-Questa licenza si applica ai testi dei volumi, ai LEGGIMI e alle immagini.
-I programmi (in R e in Python) e i fogli elettronici sono distribuiti sotto
-licenza MIT: vedi il file LICENSE-CODE. I dati originali restano delle loro
-fonti, con le loro licenze; le tabelle elaborate per i libri sono distribuite
-con licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). Fonti e licenze
+Questa licenza si applica ai testi dei volumi, ai LEGGIMI, alle immagini e
+agli altri file scritti per i libri (dizionari, elenchi, risposte).
+I programmi (in R e in Python), le pagine HTML e i fogli elettronici sono
+distribuiti sotto licenza MIT: vedi il file LICENSE-CODE. I dati originali
+restano delle loro fonti, con le loro licenze; le tabelle ricavate per i libri
+da dati con licenza aperta sono distribuite con la licenza delle fonti,
+Creative Commons Attribuzione 4.0 (CC BY 4.0). Fonti, licenze ed eccezioni
 sono indicate nel LEGGIMI dei materiali di ciascun volume.

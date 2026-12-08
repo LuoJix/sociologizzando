@@ -32,6 +32,9 @@ QUI = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(QUI)
 API = "https://zenodo.org/api"
 LICENZA = "cc-by-nc-sa-4.0"
+# Che cosa c'è nei materiali, nelle schede del libro; un volume lo cambia con il campo
+# facoltativo "materiali_breve" di volume.json (il vol. 2 ha Python, non R: 7 dicembre 2026).
+MATERIALI_BREVE = "dati, fogli elettronici, programmi in R, istruzioni"
 COLLANA = "Collana Sociologizzando"
 PAROLE_COLLANA = ["ricerca sociale", "dati pubblici", "tutorial"]
 
@@ -74,8 +77,8 @@ def prepara(cartella, v):
     descrizione = (
         f"<p>{html.escape(v['quarta'], quote=False)}</p>"
         f"<p>Volume {v['numero']} della {COLLANA}: tutorial per fare ricerca sociale con dati "
-        f"pubblici e strumenti gratuiti. I materiali per rifare tutti i calcoli (dati, fogli "
-        f"elettronici, programmi in R, istruzioni) sono in un deposito a parte: "
+        f"pubblici e strumenti gratuiti. I materiali per rifare tutti i calcoli ("
+        f"{v.get('materiali_breve', MATERIALI_BREVE)}) sono in un deposito a parte: "
         f"<a href=\"{v['materiali']}\">{v['materiali']}</a>.</p>"
         f"<p>Qui l'edizione digitale (epub) e l'interno dell'edizione a stampa (PDF).</p>")
     meta = {

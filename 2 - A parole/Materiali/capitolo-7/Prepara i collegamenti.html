@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Prepara i collegamenti</title>
+<style>
+ body{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:19px;line-height:1.55;max-width:44em;margin:2em auto;padding:0 1em;color:#111;background:#fff}
+ h1{font-size:1.6em;margin-bottom:.3em}
+ input{font-size:18px;width:100%;box-sizing:border-box;padding:.5em;border:2px solid #333;border-radius:4px}
+ button{font-size:19px;padding:.4em 1.4em;margin-top:.7em;border:2px solid #0a3d66;background:#0a3d66;color:#fff;border-radius:4px;cursor:pointer}
+ #esito{margin-top:1.4em}
+ .collegamento{display:inline-block;font-size:22px;font-weight:600;color:#0a3d66;margin:.3em 0}
+ .avviso{border:2px solid #8a1c1c;color:#5c0f0f;padding:.6em .8em;border-radius:4px}
+ .nota{color:#222}
+ code{background:#eee;color:#111;padding:0 .2em}
+</style></head><body>
+<h1>Prepara i collegamenti</h1>
+<p>Questa pagina prepara i tre collegamenti con cui si chiede a Voyant, un documento per volta, l'elenco completo
+delle espressioni di due-cinque parole che vi compaiono almeno tre volte: lo strumento Sintagmi (capitolo 7).
+Non manda niente in rete: lavora dentro il browser.</p>
+<p><b>1.</b> Caricati in Voyant i tre documenti, nell'ordine in cui si vogliono confrontare, si copia l'indirizzo che compare nella barra del browser.
+Contiene <code>corpus=</code> seguito da lettere e cifre.<br>
+<b>2.</b> Lo si incolla qui sotto e si fa clic su <b>Prepara</b>.</p>
+<input id="indirizzo" type="text" placeholder="per esempio https://voyant-tools.org/?corpus=2e0b73064b86b47380c40c31f5466ae0" autofocus>
+<br><button id="prepara">Prepara</button>
+<div id="esito"></div>
+<script>
+const NOMI = ["Documento 1", "Documento 2", "Documento 3"];
+
+function leggi(testo) {
+  testo = testo.trim();
+  if (!testo) return {errore: "La casella è vuota: incollare l'indirizzo copiato dalla barra del browser."};
+  if (!/^[a-z]+:\/\//i.test(testo)) {
+    testo = (/^(127\.0\.0\.1|localhost)/i.test(testo) ? "http://" : "https://") + testo;
+  }
+  let url;
+  try { url = new URL(testo); } catch (e) {
+    return {errore: "Questo non sembra un indirizzo. Copiare di nuovo l'indirizzo dalla barra del browser, dopo aver caricato i testi in Voyant."};
+  }
+  const corpus = url.searchParams.get("corpus");
+  if (!corpus) return {errore: "Nell'indirizzo non c'è «corpus=». Di solito vuol dire che è stato copiato prima che Voyant finisse di caricare i testi: aspettare che compaiano i riquadri, poi copiare di nuovo l'indirizzo."};
+  return {server: url.origin, corpus: corpus};
+}
+
+function collegamento(server, corpus, documento) {
+  const domanda = new URLSearchParams({tool: "corpus.CorpusNgrams", corpus: corpus, docIndex: String(documento),
+    minLength: "2", maxLength: "5", minRawFreq: "3", limit: "0", template: "phrases2tsv", outputFormat: "text"});
+  return server + "/trombone?" + domanda.toString();
+}
+
+document.getElementById("prepara").onclick = function () {
+  const esito = document.getElementById("esito");
+  const r = leggi(document.getElementById("indirizzo").value);
+  if (r.errore) { esito.innerHTML = '<p class="avviso"></p>'; esito.firstChild.textContent = r.errore; return; }
+  esito.innerHTML = "";
+  const intro = document.createElement("p"); intro.className = "nota";
+  intro.textContent = "Voyant: " + r.server + " · corpus: " + r.corpus + ". Si apre un collegamento per volta, e ciascuno si apre in una scheda nuova.";
+  esito.appendChild(intro);
+  NOMI.forEach(function (nome, i) {
+    const p = document.createElement("p");
+    const a = document.createElement("a");
+    a.className = "collegamento"; a.target = "_blank"; a.rel = "noopener";
+    a.href = collegamento(r.server, r.corpus, i);
+    a.textContent = nome;
+    p.appendChild(a);
+    p.appendChild(document.createTextNode("  (da incollare nella linguetta " + nome + " del foglio)"));
+    esito.appendChild(p);
+  });
+};
+document.getElementById("indirizzo").addEventListener("keydown", function (e) { if (e.key === "Enter") document.getElementById("prepara").click(); });
+</script>
+</body></html>

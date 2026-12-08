@@ -1,0 +1,49 @@
+riga;colonna;frammento;espressione
+1;1;La strategia nazionale;strategia nazionale
+2;1;Il quadro delle linee di indirizzo;linee di indirizzo
+3;1;L'approccio delle politiche intersettoriali;politiche intersettoriali
+4;1;L'integrazione delle strategie di prevenzione;strategie di prevenzione
+5;1;Il sistema di monitoraggio e valutazione;monitoraggio e valutazione
+6;1;La valutazione di impatto;valutazione di impatto
+1;2;promuove;
+2;2;favorisce;
+3;2;garantisce;
+4;2;sviluppa;
+5;2;sostiene;
+6;2;implementa;
+1;3;la presa in carico;presa in carico
+2;3;l'adozione di stili di vita salutari;adozione di stili di vita
+3;3;la valutazione degli impatti sulla salute;impatti sulla salute
+4;3;la pratica regolare dell'attività fisica;attività fisica
+5;3;la preparazione e risposta alle emergenze infettive;risposta alle emergenze infettive
+6;3;la qualità dell'aria;qualità dell aria
+1;4;secondo le buone pratiche,;buone pratiche
+2;4;in coerenza con le linee guida,;linee guida
+3;4;per migliorare la qualità,;migliorare la qualità
+4;4;per ridurre i fattori di rischio,;fattori di rischio
+5;4;a fronte dell'invecchiamento della popolazione,;invecchiamento della popolazione
+6;4;in termini di impatto sanitario,;impatto sanitario
+1;5;favorendo e promuovendo;
+2;5;rafforzando e integrando;
+3;5;garantendo e valorizzando;
+4;5;sviluppando e potenziando;
+5;5;assicurando e orientando;
+6;5;diffondendo e facilitando;
+1;6;a livello regionale;livello regionale
+2;6;a livello centrale;livello centrale
+3;6;con gli operatori sanitari;operatori sanitari
+4;6;con i portatori di interesse;portatori di interesse
+5;6;per tutto il ciclo di vita;ciclo di vita
+6;6;attraverso i flussi informativi;flussi informativi
+1;7;la sicurezza delle strade;sicurezza delle strade
+2;7;l'attuazione del piano d'azione;piano d azione
+3;7;il miglioramento dell'ambiente di vita;ambiente di vita
+4;7;le misure di prevenzione;misure di prevenzione
+5;7;la valutazione e gestione del rischio;gestione del rischio
+6;7;le attività di vigilanza e controllo;vigilanza e controllo
+1;G;con particolare attenzione allo stress lavoro correlato;particolare attenzione + stress lavoro correlato
+2;G;con particolare attenzione all'aria indoor;particolare attenzione + aria indoor
+3;G;con particolare attenzione agli ambienti di lavoro;particolare attenzione + ambienti di lavoro
+4;G;con particolare attenzione agli operatori del settore;particolare attenzione + operatori del settore
+5;G;con particolare attenzione ai dispositivi di sicurezza;particolare attenzione + dispositivi di sicurezza
+6;G;con particolare attenzione agli ambienti indoor e outdoor;particolare attenzione + indoor e outdoor

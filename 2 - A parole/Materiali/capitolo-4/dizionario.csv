@@ -1,0 +1,378 @@
+categoria;forma;regola
+P0;determinanti sociali;conta
+P0;determinanti socio-economici;conta
+P0;determinanti socioeconomici;conta
+P0;determinanti sociali della salute;conta
+P0;prerequisiti;conta
+P0;condizioni di vita;conta
+P0;condizione socio-economica;conta
+P0;condizione socioeconomica;conta
+P0;condizioni socio-economiche;conta
+P0;condizioni socioeconomiche;conta
+P0;posizione sociale;conta
+P0;gradiente sociale;conta
+P0;determinante;esclusa
+P0;determinanti;esclusa
+P0;requisiti;esclusa
+P1;pace;conta
+P1;guerra;conta
+P1;guerre;conta
+P1;conflitto armato;conta
+P1;conflitti armati;conta
+P1;conflitto di interessi;esclusa
+P1;conflitti di interessi;esclusa
+P1;conflitto di interesse;esclusa
+P1;conflitti di interesse;esclusa
+P2;abitazione;conta
+P2;abitazioni;conta
+P2;abitativo;conta
+P2;abitativa;conta
+P2;abitativi;conta
+P2;abitative;conta
+P2;alloggio;conta
+P2;alloggi;conta
+P2;edilizia residenziale pubblica;conta
+P2;edilizia popolare;conta
+P2;housing;conta
+P2;senza dimora;conta
+P2;senzatetto;conta
+P2;sfratto;conta
+P2;sfratti;conta
+P2;affitto;conta
+P2;affitti;conta
+P2;disagio abitativo;conta
+P2;emergenza abitativa;conta
+P2;case particolarmente affollate;conta
+P2;casa trasporti tempo libero;conta
+P2;alloggi precari;conta
+P2;casa;esclusa
+P2;case;esclusa
+P2;casa della salute;esclusa
+P2;case della salute;esclusa
+P2;casa della comunità;esclusa
+P2;case della comunità;esclusa
+P2;casa di cura;esclusa
+P2;case di cura;esclusa
+P2;casa di riposo;esclusa
+P2;case di riposo;esclusa
+P2;a casa;esclusa
+P2;in casa;esclusa
+P2;fuori casa;esclusa
+P2;civile abitazione;esclusa
+P2;civili abitazioni;esclusa
+P2;sicurezza delle abitazioni;esclusa
+P2;sicurezza abitazioni;esclusa
+P2;propria abitazione;esclusa
+P2;salute nelle abitazioni;esclusa
+P2;alloggio e ristorazione;esclusa
+P3;istruzione;conta
+P3;titolo di studio;conta
+P3;titoli di studio;conta
+P3;livello di istruzione;conta
+P3;livelli di istruzione;conta
+P3;scolarità;conta
+P3;scolarizzazione;conta
+P3;dispersione scolastica;conta
+P3;abbandono scolastico;conta
+P3;analfabetismo;conta
+P3;bassa scolarità;conta
+P3;istruzioni;esclusa
+P3;alfabetizzazione sanitaria;esclusa
+P3;health literacy;esclusa
+P4;povertà alimentare;conta
+P4;insicurezza alimentare;conta
+P4;accesso al cibo;conta
+P4;aiuti alimentari;conta
+P4;banco alimentare;conta
+P4;food insecurity;conta
+P4;cibo;esclusa
+P4;sicurezza alimentare;esclusa
+P5;reddito;conta
+P5;redditi;conta
+P5;reddituale;conta
+P5;reddituali;conta
+P5;povertà;conta
+P5;povero;conta
+P5;povera;conta
+P5;poveri;conta
+P5;povere;conta
+P5;impoverimento;conta
+P5;deprivazione;conta
+P5;deprivato;conta
+P5;deprivata;conta
+P5;deprivati;conta
+P5;deprivate;conta
+P5;condizione economica;conta
+P5;condizioni economiche;conta
+P5;difficoltà economiche;conta
+P5;svantaggio economico;conta
+P5;svantaggio socio-economico;conta
+P5;svantaggio socioeconomico;conta
+P5;socio-economico;conta
+P5;socio-economica;conta
+P5;socio-economici;conta
+P5;socio-economiche;conta
+P5;socioeconomico;conta
+P5;socioeconomica;conta
+P5;socioeconomici;conta
+P5;socioeconomiche;conta
+P5;salario;conta
+P5;salari;conta
+P5;isee;conta
+P5;reddito di cittadinanza;conta
+P5;assegno di inclusione;conta
+P6;ecosistema;conta
+P6;ecosistemi;conta
+P6;eco-sistema;conta
+P6;biodiversità;conta
+P6;clima;conta
+P6;climatico;conta
+P6;climatica;conta
+P6;climatici;conta
+P6;climatiche;conta
+P6;cambiamenti climatici;conta
+P6;cambiamento climatico;conta
+P6;clima scolastico;esclusa
+P6;clima organizzativo;esclusa
+P7;risorse naturali;conta
+P7;fonti rinnovabili;conta
+P7;energie rinnovabili;conta
+P7;consumo di suolo;conta
+P7;sustainable resources;conta
+P7;sostenibilità;esclusa
+P7;sostenibilità ambientale;conta
+P7;obiettivi di sostenibilità;conta
+P7;politiche di sostenibilità;conta
+P7;sostenibilità dei prodotti;conta
+P7;sostenibilità ed eco-compatibilità;conta
+P7;eco-sostenibilità;conta
+P7;ecosostenibilità;conta
+P7;sostenibilità ed ecocompatibilità;conta
+P7;sostenibilità in chiave economica, sociale e ambientale;conta
+P7;sostenibilità e alla preservazione;conta
+P7;sostenibile;conta
+P7;energia;conta
+P7;accesso all'acqua;conta
+P7;disponibilità di acqua;conta
+P7;sostenibili;esclusa
+P7;sostenibilità economica;esclusa
+P7;sostenibilità del sistema;esclusa
+P7;sostenibilità finanziaria;esclusa
+P7;sostenibilità delle azioni;esclusa
+P7;sostenibilità degli interventi;esclusa
+P7;sostenibilità della prevenzione;esclusa
+P7;sostenibilità dei sistemi;esclusa
+P7;sostenibilità economico organizzativa;esclusa
+P7;sostenibilità in sanità;conta
+P8;equità;conta
+P8;equo;conta
+P8;equa;conta
+P8;equi;conta
+P8;eque;conta
+P8;iniquità;conta
+P8;iniquo;conta
+P8;iniqua;conta
+P8;iniqui;conta
+P8;inique;conta
+P8;disuguaglianza;conta
+P8;disuguaglianze;conta
+P8;diseguaglianza;conta
+P8;diseguaglianze;conta
+P8;disparità;conta
+P8;giustizia sociale;conta
+P8;svantaggio sociale;conta
+P8;gruppi svantaggiati;conta
+P8;gruppi vulnerabili;conta
+P8;fasce deboli;conta
+P8;health equity audit;conta
+P8;equity;conta
+P8;equity-oriented;conta
+P8;lente dell'equità;conta
+P8;vulnerabile;conta
+P8;vulnerabili;conta
+P8;gruppi più fragili;conta
+P8;gruppi fragili;conta
+P8;fasce più fragili;conta
+P8;aree più fragili;conta
+P8;a rischio di fragilità;conta
+P8;fragile;esclusa
+P8;fragili;esclusa
+P8;fragilità;esclusa
+P9;occupazione;conta
+P9;occupazionale;conta
+P9;occupazionali;conta
+P9;disoccupazione;conta
+P9;disoccupato;conta
+P9;disoccupata;conta
+P9;disoccupati;conta
+P9;disoccupate;conta
+P9;precarietà;conta
+P9;precario;conta
+P9;precaria;conta
+P9;precari;conta
+P9;precarie;conta
+P9;condizione lavorativa;conta
+P9;condizioni lavorative;conta
+P9;inserimento lavorativo;conta
+P9;lavoro;esclusa
+P9;lavori;esclusa
+P9;lavoratori;esclusa
+P9;lavoratrici;esclusa
+P9;gruppo di lavoro;esclusa
+P9;gruppi di lavoro;esclusa
+P9;tavolo di lavoro;esclusa
+P9;piano di lavoro;esclusa
+P9;luoghi di lavoro;esclusa
+P9;ambienti di lavoro;esclusa
+P9;ambiente di lavoro;esclusa
+P9;sicurezza sul lavoro;esclusa
+P9;salute e sicurezza;esclusa
+P9;condizioni di salute precarie;esclusa
+P10;acqua;conta
+P10;acque;conta
+P10;acque destinate al consumo umano;conta
+P10;inquinamento;conta
+P10;inquinante;conta
+P10;inquinanti;conta
+P10;qualità dell'aria;conta
+P10;emissioni;conta
+P10;ambienti di vita;conta
+P10;ambiente di vita;conta
+P10;rumore;conta
+P10;amianto;conta
+P10;radon;conta
+P10;ambiente;conta
+P10;ambienti;conta
+P10;ambientale;conta
+P10;ambientali;conta
+P10;determinanti ambientali;conta
+P10;ambiente scolastico;esclusa
+P10;ambienti favorevoli;esclusa
+P10;ambiente formativo;esclusa
+P10;ambiente fisico;esclusa
+P10;ambiente sociale;esclusa
+P10;ambiente favorevole;esclusa
+P10;prevenzione ambientale;esclusa
+S0;stile di vita;conta
+S0;stili di vita;conta
+S0;stili di vita sani;conta
+S0;stili di vita salutari;conta
+S0;corretti stili di vita;conta
+S0;scelte salutari;conta
+S0;abitudini;conta
+S0;comportamenti a rischio;conta
+S0;comportamenti salutari;conta
+S0;comportamento a rischio;conta
+S0;fattori di rischio comportamentali;conta
+S0;determinanti comportamentali;conta
+S0;comportamento;conta
+S0;comportamenti;conta
+S0;comportamentale;conta
+S0;comportamentali;conta
+S0;comportamentale organizzativa;esclusa
+S1;fumo;conta
+S1;fumo passivo;conta
+S1;fumatore;conta
+S1;fumatrice;conta
+S1;fumatori;conta
+S1;fumatrici;conta
+S1;tabacco;conta
+S1;tabagismo;conta
+S1;sigaretta;conta
+S1;sigarette;conta
+S1;sigarette elettroniche;conta
+S1;nicotina;conta
+S1;smettere di fumare;conta
+S1;dipendenza da tabacco;conta
+S1;dipendenza da nicotina;conta
+S1;fumi;esclusa
+S2;alcol;conta
+S2;alcool;conta
+S2;alcolico;conta
+S2;alcolica;conta
+S2;alcolici;conta
+S2;alcoliche;conta
+S2;alcolismo;conta
+S2;bevande alcoliche;conta
+S2;consumo di alcol;conta
+S2;consumo a rischio;conta
+S2;binge drinking;conta
+S2;dipendenza da alcol;conta
+S3;alimentazione;conta
+S3;sana alimentazione;conta
+S3;dieta;conta
+S3;diete;conta
+S3;nutrizione;conta
+S3;nutrizionale;conta
+S3;nutrizionali;conta
+S3;frutta;conta
+S3;verdura;conta
+S3;consumo di sale;conta
+S3;zuccheri;conta
+S3;sovrappeso;conta
+S3;obesità;conta
+S3;sale nel cibo;conta
+S3;consumo di sale nel cibo;conta
+S3;abitudini alimentari;conta
+S3;offerta alimentare;conta
+S3;comportamenti alimentari;conta
+S3;comportamento alimentare;conta
+S3;educazione alimentare;conta
+S3;consumi alimentari;conta
+S3;stili alimentari;conta
+S3;disturbi alimentari;conta
+S3;regime alimentare;conta
+S3;alimentare;esclusa
+S3;alimentari;esclusa
+S4;attività fisica;conta
+S4;attività motoria;conta
+S4;esercizio fisico;conta
+S4;sedentarietà;conta
+S4;sedentario;conta
+S4;sedentaria;conta
+S4;sedentari;conta
+S4;sedentarie;conta
+S4;gruppi di cammino;conta
+S4;mobilità attiva;conta
+S4;sport;conta
+S4;sportivo;conta
+S4;sportiva;conta
+S4;sportivi;conta
+S4;sportive;conta
+S4;movimento;conta
+S4;mezzi in movimento;esclusa
+S5;dipendenze patologiche;conta
+S5;droga;conta
+S5;droghe;conta
+S5;stupefacenti;conta
+S5;sostanze stupefacenti;conta
+S5;sostanze psicoattive;conta
+S5;cannabis;conta
+S5;cocaina;conta
+S5;eroina;conta
+S5;oppioidi;conta
+S5;gioco d'azzardo;conta
+S5;gioco d'azzardo patologico;conta
+S5;azzardo;conta
+S5;ludopatia;conta
+S5;scommesse;conta
+S5;dipendenze comportamentali;conta
+S5;dipendenza da internet;conta
+S5;dipendenza;conta
+S5;dipendenze;conta
+S5;dipendente;esclusa
+S5;dipendenti;esclusa
+S5;gioco;esclusa
+P7;impatto e sostenibilità;esclusa
+P0;molteplicità di determinanti;conta
+P9;lavoratori socialmente più deboli;conta
+P9;rischi occupazionali ambientali;esclusa
+P9;rischi occupazionali;esclusa
+P9;rischio occupazionali;esclusa
+P9;cancerogeni occupazionali;esclusa
+P9;tumori occupazionali;esclusa
+P9;biomonitoraggio occupazionale;esclusa
+P9;prevenzione occupazionale;esclusa
+P7;obiettivi di sostenibilità ambientale;conta
+P7;politiche di sostenibilità ambientale;conta
+P9;salute e sicurezza sul lavoro;esclusa

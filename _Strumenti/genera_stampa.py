@@ -212,6 +212,7 @@ blockquote p {{ margin: 0 0 0.55em 0; }}
 table {{ width: 100%; border-collapse: collapse; margin: 0.9em 0 1.3em 0;
          font-family: "Avenir Next"; font-size: 8pt; font-variant-numeric: tabular-nums;
          line-height: 1.3; text-align: left; hyphens: auto;
+         hyphenate-limit-chars: 11 5 5;  /* parole sotto le 11 lettere intere: niente «im-ple-men-ta» (8 dic 2026) */
          border-top: 0.9pt solid #222; border-bottom: 0.9pt solid #222; }}
 th {{ font-weight: 600; hyphens: none; border-bottom: 0.6pt solid #222; }}
 th, td {{ padding: 3pt 4pt; vertical-align: top; }}
@@ -221,6 +222,9 @@ tr {{ break-inside: avoid; }}
    in una pagina, e una tabella divisa costringe a voltare per leggerla */
 table {{ break-inside: avoid; }}
 
+/* il capoverso che introduce una citazione a blocco («Una frase:») non resta solo
+   in fondo alla pagina (8 dicembre 2026) */
+p:has(+ blockquote) {{ break-after: avoid; }}
 figure {{ margin: 1.2em 0; break-inside: avoid; }}
 figure img {{ display: block; max-width: 100%; max-height: 5.2in; margin: 0 auto; }}
 figure.qr img {{ width: 1.1in; height: 1.1in; }}
@@ -234,7 +238,7 @@ p.didascalia {{ font-size: 8.5pt; font-style: italic; text-align: center; color:
 .titolo .sottotitolo-libro {{ font-style: italic; font-size: 12.5pt; text-align: center;
                               hyphens: none; margin-bottom: 1.6in; }}
 .titolo .autore {{ font-family: "Avenir Next"; font-size: 11pt; letter-spacing: 1.5px; text-align: center; }}
-.diritti {{ font-size: 8.5pt; line-height: 1.6; padding-top: 2.1in; text-align: left; hyphens: none; }}
+.diritti {{ font-size: 8.5pt; line-height: 1.6; padding-top: 1.4in;  /* 2.1in fino all'8 dic 2026: il colophon del vol. 2 non ci stava */ text-align: left; hyphens: none; }}
 .diritti p {{ margin: 0 0 0.7em 0; }}
 
 .indice {{ page: toc; }}

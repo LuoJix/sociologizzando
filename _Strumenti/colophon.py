@@ -15,6 +15,20 @@ import datetime
 COLLANA = "Sociologizzando"
 SEGNAPOSTO = "[indirizzo dei materiali da completare]"
 
+# La formula di Erranze (AI_IT in aggiorna-collana.py: se cambia là, si cambia qui).
+AI_IT = ("Il testo è stato scritto dall'autore; strumenti di intelligenza artificiale sono stati "
+         "utilizzati come supporto editoriale (rifinitura linguistica e coerenza del testo).")
+
+# Le frasi del vol. 1. Un volume le sostituisce con i campi facoltativi "colophon_materiali"
+# ({materiali} diventa l'indirizzo) e "colophon_ai" (ciò che segue AI_IT) del suo volume.json:
+# il vol. 2 ha programmi in Python e niente dati altrui (7 dicembre 2026).
+MATERIALI_VOL1 = ("I materiali per rifare i conti (dati, fogli elettronici, programmi in R e istruzioni) sono "
+                  "pubblicati a parte: {materiali} (come si scaricano lo spiega la pagina «I materiali»). "
+                  "I programmi sono distribuiti con licenza MIT; i dati restano delle loro fonti, citate in "
+                  "fondo a ogni capitolo.")
+AI_VOL1 = ("I programmi in R dei materiali sono stati scritti con strumenti di intelligenza artificiale, "
+           "e provati dall'autore passo per passo.")
+
 
 def anno(v):
     """Campo facoltativo "anno" di volume.json; se manca, l'anno in corso."""
@@ -41,14 +55,8 @@ def paragrafi(v):
         f"© {a} {v['autore']}. Il testo è distribuito con licenza Creative Commons BY-NC-SA 4.0 "
         "(<https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it>): si può copiare e adattare "
         "citando l'autore, senza scopo di lucro e condividendo allo stesso modo.",
-        "I materiali per rifare i conti (dati, fogli elettronici, programmi in R e istruzioni) sono "
-        f"pubblicati a parte: {materiali(v)} (come si scaricano lo spiega la pagina «I materiali»). "
-        "I programmi sono distribuiti con licenza MIT; i dati restano delle loro fonti, citate in "
-        "fondo a ogni capitolo.",
-        "Il testo è stato scritto dall'autore; strumenti di intelligenza artificiale sono stati "
-        "utilizzati come supporto editoriale (rifinitura linguistica e coerenza del testo). I "
-        "programmi in R dei materiali sono stati scritti con strumenti di intelligenza artificiale, "
-        "e provati dall'autore passo per passo.",
+        v.get("colophon_materiali", MATERIALI_VOL1).format(materiali=materiali(v)),
+        AI_IT + " " + v.get("colophon_ai", AI_VOL1),
         "In copertina, l'emblema della collana: diciotto figurine alla maniera di Isotype, il "
         "linguaggio per immagini di Otto Neurath.",
         f"Prima edizione: {a}",

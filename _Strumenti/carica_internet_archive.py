@@ -30,6 +30,9 @@ from datetime import date
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(QUI)
+# Che cosa c'è nei materiali, nelle schede del libro; un volume lo cambia con il campo
+# facoltativo "materiali_breve" di volume.json (il vol. 2 ha Python, non R: 7 dicembre 2026).
+MATERIALI_BREVE = "dati, fogli elettronici, programmi in R, istruzioni"
 COLLANA = "Collana Sociologizzando"
 LICENZA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 PAROLE_COLLANA = ["ricerca sociale", "dati pubblici", "tutorial"]
@@ -56,8 +59,8 @@ def prepara(cartella, v):
     parole = list(PAROLE_COLLANA)
     parole += [p for p in v.get("parole_chiave", []) if p not in parole]
     altro = (f"Volume {v['numero']} della {COLLANA}: tutorial per fare ricerca sociale con dati "
-             f"pubblici e strumenti gratuiti. I materiali per rifare tutti i calcoli (dati, fogli "
-             f"elettronici, programmi in R, istruzioni) sono su Zenodo: {v['materiali']}")
+             f"pubblici e strumenti gratuiti. I materiali per rifare tutti i calcoli ("
+             f"{v.get('materiali_breve', MATERIALI_BREVE)}) sono su Zenodo: {v['materiali']}")
     if v.get("ebook"):
         altro += f". Il libro è depositato anche su Zenodo: {v['ebook']}"
     meta = {

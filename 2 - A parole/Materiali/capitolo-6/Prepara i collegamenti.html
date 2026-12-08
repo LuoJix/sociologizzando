@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Prepara i collegamenti</title>
+<style>
+ body{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:19px;line-height:1.55;max-width:44em;margin:2em auto;padding:0 1em;color:#111;background:#fff}
+ h1{font-size:1.6em;margin-bottom:.3em}
+ input{font-size:18px;width:100%;box-sizing:border-box;padding:.5em;border:2px solid #333;border-radius:4px}
+ button{font-size:19px;padding:.4em 1.4em;margin-top:.7em;border:2px solid #0a3d66;background:#0a3d66;color:#fff;border-radius:4px;cursor:pointer}
+ #esito{margin-top:1.4em}
+ .collegamento{display:inline-block;font-size:22px;font-weight:600;color:#0a3d66;margin:.3em 0}
+ .avviso{border:2px solid #8a1c1c;color:#5c0f0f;padding:.6em .8em;border-radius:4px}
+ .nota{color:#222}
+ code{background:#eee;color:#111;padding:0 .2em}
+</style></head><body>
+<h1>Prepara i collegamenti</h1>
+<p>Questa pagina prepara i due collegamenti con cui si chiede a Voyant di contare tutte le 377 forme del dizionario
+(capitolo 6). Non manda niente in rete: lavora dentro il browser.</p>
+<p><b>1.</b> Caricati i testi in Voyant, si copia l'indirizzo che compare nella barra del browser.
+Contiene <code>corpus=</code> seguito da lettere e cifre.<br>
+<b>2.</b> Lo si incolla qui sotto e si fa clic su <b>Prepara</b>.</p>
+<input id="indirizzo" type="text" placeholder="per esempio https://voyant-tools.org/?corpus=2e0b73064b86b47380c40c31f5466ae0" autofocus>
+<br><button id="prepara">Prepara</button>
+<div id="esito"></div>
+<script>
+const META = [["\"determinanti sociali\"", "\"determinanti socio economici\"", "\"determinanti socioeconomici\"", "\"determinanti sociali della salute\"", "prerequisiti", "\"condizioni di vita\"", "\"condizione socio economica\"", "\"condizione socioeconomica\"", "\"condizioni socio economiche\"", "\"condizioni socioeconomiche\"", "\"posizione sociale\"", "\"gradiente sociale\"", "determinante", "determinanti", "requisiti", "pace", "guerra", "guerre", "\"conflitto armato\"", "\"conflitti armati\"", "\"conflitto di interessi\"", "\"conflitti di interessi\"", "\"conflitto di interesse\"", "\"conflitti di interesse\"", "abitazione", "abitazioni", "abitativo", "abitativa", "abitativi", "abitative", "alloggio", "alloggi", "\"edilizia residenziale pubblica\"", "\"edilizia popolare\"", "housing", "\"senza dimora\"", "senzatetto", "sfratto", "sfratti", "affitto", "affitti", "\"disagio abitativo\"", "\"emergenza abitativa\"", "\"case particolarmente affollate\"", "\"casa trasporti tempo libero\"", "\"alloggi precari\"", "casa", "case", "\"casa della salute\"", "\"case della salute\"", "\"casa della comunità\"", "\"case della comunità\"", "\"casa di cura\"", "\"case di cura\"", "\"casa di riposo\"", "\"case di riposo\"", "\"a casa\"", "\"in casa\"", "\"fuori casa\"", "\"civile abitazione\"", "\"civili abitazioni\"", "\"sicurezza delle abitazioni\"", "\"sicurezza abitazioni\"", "\"propria abitazione\"", "\"salute nelle abitazioni\"", "\"alloggio e ristorazione\"", "istruzione", "\"titolo di studio\"", "\"titoli di studio\"", "\"livello di istruzione\"", "\"livelli di istruzione\"", "scolarità", "scolarizzazione", "\"dispersione scolastica\"", "\"abbandono scolastico\"", "analfabetismo", "\"bassa scolarità\"", "istruzioni", "\"alfabetizzazione sanitaria\"", "\"health literacy\"", "\"povertà alimentare\"", "\"insicurezza alimentare\"", "\"accesso al cibo\"", "\"aiuti alimentari\"", "\"banco alimentare\"", "\"food insecurity\"", "cibo", "\"sicurezza alimentare\"", "reddito", "redditi", "reddituale", "reddituali", "povertà", "povero", "povera", "poveri", "povere", "impoverimento", "deprivazione", "deprivato", "deprivata", "deprivati", "deprivate", "\"condizione economica\"", "\"condizioni economiche\"", "\"difficoltà economiche\"", "\"svantaggio economico\"", "\"svantaggio socio economico\"", "\"svantaggio socioeconomico\"", "\"socio economico\"", "\"socio economica\"", "\"socio economici\"", "\"socio economiche\"", "socioeconomico", "socioeconomica", "socioeconomici", "socioeconomiche", "salario", "salari", "isee", "\"reddito di cittadinanza\"", "\"assegno di inclusione\"", "ecosistema", "ecosistemi", "\"eco sistema\"", "biodiversità", "clima", "climatico", "climatica", "climatici", "climatiche", "\"cambiamenti climatici\"", "\"cambiamento climatico\"", "\"clima scolastico\"", "\"clima organizzativo\"", "\"risorse naturali\"", "\"fonti rinnovabili\"", "\"energie rinnovabili\"", "\"consumo di suolo\"", "\"sustainable resources\"", "sostenibilità", "\"sostenibilità ambientale\"", "\"obiettivi di sostenibilità\"", "\"politiche di sostenibilità\"", "\"sostenibilità dei prodotti\"", "\"sostenibilità ed eco compatibilità\"", "\"eco sostenibilità\"", "ecosostenibilità", "\"sostenibilità ed ecocompatibilità\"", "\"sostenibilità in chiave economica sociale e ambientale\"", "\"sostenibilità e alla preservazione\"", "sostenibile", "energia", "\"accesso all acqua\"", "\"disponibilità di acqua\"", "sostenibili", "\"sostenibilità economica\"", "\"sostenibilità del sistema\"", "\"sostenibilità finanziaria\"", "\"sostenibilità delle azioni\"", "\"sostenibilità degli interventi\"", "\"sostenibilità della prevenzione\"", "\"sostenibilità dei sistemi\"", "\"sostenibilità economico organizzativa\"", "\"sostenibilità in sanità\"", "equità", "equo", "equa", "equi", "eque", "iniquità", "iniquo", "iniqua", "iniqui", "inique", "disuguaglianza", "disuguaglianze", "diseguaglianza", "diseguaglianze", "disparità", "\"giustizia sociale\"", "\"svantaggio sociale\"", "\"gruppi svantaggiati\"", "\"gruppi vulnerabili\"", "\"fasce deboli\"", "\"health equity audit\"", "equity", "\"equity oriented\"", "\"lente dell equità\""], ["vulnerabile", "vulnerabili", "\"gruppi più fragili\"", "\"gruppi fragili\"", "\"fasce più fragili\"", "\"aree più fragili\"", "\"a rischio di fragilità\"", "fragile", "fragili", "fragilità", "occupazione", "occupazionale", "occupazionali", "disoccupazione", "disoccupato", "disoccupata", "disoccupati", "disoccupate", "precarietà", "precario", "precaria", "precari", "precarie", "\"condizione lavorativa\"", "\"condizioni lavorative\"", "\"inserimento lavorativo\"", "lavoro", "lavori", "lavoratori", "lavoratrici", "\"gruppo di lavoro\"", "\"gruppi di lavoro\"", "\"tavolo di lavoro\"", "\"piano di lavoro\"", "\"luoghi di lavoro\"", "\"ambienti di lavoro\"", "\"ambiente di lavoro\"", "\"sicurezza sul lavoro\"", "\"salute e sicurezza\"", "\"condizioni di salute precarie\"", "acqua", "acque", "\"acque destinate al consumo umano\"", "inquinamento", "inquinante", "inquinanti", "\"qualità dell aria\"", "emissioni", "\"ambienti di vita\"", "\"ambiente di vita\"", "rumore", "amianto", "radon", "ambiente", "ambienti", "ambientale", "ambientali", "\"determinanti ambientali\"", "\"ambiente scolastico\"", "\"ambienti favorevoli\"", "\"ambiente formativo\"", "\"ambiente fisico\"", "\"ambiente sociale\"", "\"ambiente favorevole\"", "\"prevenzione ambientale\"", "\"stile di vita\"", "\"stili di vita\"", "\"stili di vita sani\"", "\"stili di vita salutari\"", "\"corretti stili di vita\"", "\"scelte salutari\"", "abitudini", "\"comportamenti a rischio\"", "\"comportamenti salutari\"", "\"comportamento a rischio\"", "\"fattori di rischio comportamentali\"", "\"determinanti comportamentali\"", "comportamento", "comportamenti", "comportamentale", "comportamentali", "\"comportamentale organizzativa\"", "fumo", "\"fumo passivo\"", "fumatore", "fumatrice", "fumatori", "fumatrici", "tabacco", "tabagismo", "sigaretta", "sigarette", "\"sigarette elettroniche\"", "nicotina", "\"smettere di fumare\"", "\"dipendenza da tabacco\"", "\"dipendenza da nicotina\"", "fumi", "alcol", "alcool", "alcolico", "alcolica", "alcolici", "alcoliche", "alcolismo", "\"bevande alcoliche\"", "\"consumo di alcol\"", "\"consumo a rischio\"", "\"binge drinking\"", "\"dipendenza da alcol\"", "alimentazione", "\"sana alimentazione\"", "dieta", "diete", "nutrizione", "nutrizionale", "nutrizionali", "frutta", "verdura", "\"consumo di sale\"", "zuccheri", "sovrappeso", "obesità", "\"sale nel cibo\"", "\"consumo di sale nel cibo\"", "\"abitudini alimentari\"", "\"offerta alimentare\"", "\"comportamenti alimentari\"", "\"comportamento alimentare\"", "\"educazione alimentare\"", "\"consumi alimentari\"", "\"stili alimentari\"", "\"disturbi alimentari\"", "\"regime alimentare\"", "alimentare", "alimentari", "\"attività fisica\"", "\"attività motoria\"", "\"esercizio fisico\"", "sedentarietà", "sedentario", "sedentaria", "sedentari", "sedentarie", "\"gruppi di cammino\"", "\"mobilità attiva\"", "sport", "sportivo", "sportiva", "sportivi", "sportive", "movimento", "\"mezzi in movimento\"", "\"dipendenze patologiche\"", "droga", "droghe", "stupefacenti", "\"sostanze stupefacenti\"", "\"sostanze psicoattive\"", "cannabis", "cocaina", "eroina", "oppioidi", "\"gioco d azzardo\"", "\"gioco d azzardo patologico\"", "azzardo", "ludopatia", "scommesse", "\"dipendenze comportamentali\"", "\"dipendenza da internet\"", "dipendenza", "dipendenze", "dipendente", "dipendenti", "gioco", "\"impatto e sostenibilità\"", "\"molteplicità di determinanti\"", "\"lavoratori socialmente più deboli\"", "\"rischi occupazionali ambientali\"", "\"rischi occupazionali\"", "\"rischio occupazionali\"", "\"cancerogeni occupazionali\"", "\"tumori occupazionali\"", "\"biomonitoraggio occupazionale\"", "\"prevenzione occupazionale\"", "\"obiettivi di sostenibilità ambientale\"", "\"politiche di sostenibilità ambientale\"", "\"salute e sicurezza sul lavoro\""]];
+const NOMI = ["Prima metà", "Seconda metà"];
+
+function leggi(testo) {
+  testo = testo.trim();
+  if (!testo) return {errore: "La casella è vuota: incollare l'indirizzo copiato dalla barra del browser."};
+  if (!/^[a-z]+:\/\//i.test(testo)) {
+    testo = (/^(127\.0\.0\.1|localhost)/i.test(testo) ? "http://" : "https://") + testo;
+  }
+  let url;
+  try { url = new URL(testo); } catch (e) {
+    return {errore: "Questo non sembra un indirizzo. Copiare di nuovo l'indirizzo dalla barra del browser, dopo aver caricato i testi in Voyant."};
+  }
+  const corpus = url.searchParams.get("corpus");
+  if (!corpus) return {errore: "Nell'indirizzo non c'è «corpus=». Di solito vuol dire che è stato copiato prima che Voyant finisse di caricare i testi: aspettare che compaiano i riquadri, poi copiare di nuovo l'indirizzo."};
+  return {server: url.origin, corpus: corpus};
+}
+
+function collegamento(server, corpus, forme) {
+  const domanda = new URLSearchParams({tool: "corpus.DocumentTerms", corpus: corpus, query: forme.join(","),
+    start: "0", template: "documentterms2tsv", outputFormat: "text"});
+  return server + "/trombone?" + domanda.toString();
+}
+
+document.getElementById("prepara").onclick = function () {
+  const esito = document.getElementById("esito");
+  const r = leggi(document.getElementById("indirizzo").value);
+  if (r.errore) { esito.innerHTML = '<p class="avviso"></p>'; esito.firstChild.textContent = r.errore; return; }
+  esito.innerHTML = "";
+  const intro = document.createElement("p"); intro.className = "nota";
+  intro.textContent = "Voyant: " + r.server + " · corpus: " + r.corpus + ". Si apre un collegamento per volta, e ciascuno si apre in una scheda nuova.";
+  esito.appendChild(intro);
+  META.forEach(function (forme, i) {
+    const p = document.createElement("p");
+    const a = document.createElement("a");
+    a.className = "collegamento"; a.target = "_blank"; a.rel = "noopener";
+    a.href = collegamento(r.server, r.corpus, forme);
+    a.textContent = NOMI[i];
+    p.appendChild(a);
+    p.appendChild(document.createTextNode("  (" + forme.length + " forme)"));
+    esito.appendChild(p);
+  });
+};
+document.getElementById("indirizzo").addEventListener("keydown", function (e) { if (e.key === "Enter") document.getElementById("prepara").click(); });
+</script>
+</body></html>
